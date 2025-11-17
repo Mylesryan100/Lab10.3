@@ -16,7 +16,7 @@ function App() {
 
   return (
     <>
-    <div>
+    <div className={`app-container ${theme}`}>
       <h1>Todo App</h1>
       <h2>(Context API)</h2>
       <ThemeToggleButton />
@@ -28,5 +28,25 @@ function App() {
     </>
   );
 }
-
 export default App;
+
+// function App() {
+//   const themeContext = useContext(ThemeContext);
+//   const theme = themeContext?.theme || "light";
+//   // const [count, setCount] = useState(0)
+
+//   return (
+//     <>
+//     <div className={app-container ${theme}}>
+//       <h1>Todo App</h1>
+//       <h2>(Context API)</h2>
+//       <ThemeToggleButton />
+//       <TodoInput />
+//       <FilterButtons />
+//       <TodosList/>
+//     </div>
+//     </>
+//   );
+// }
+
+// export default App;

@@ -1,7 +1,7 @@
 import { useContext, useState } from "react";
 import { TodosContext } from "../context/TodosContext";
 
-function TodoItem({ todo }) {
+function TodoItem({ todo }: { todo: Todo }) {
   const todosContext = useContext(TodosContext);
   const [isEditing, setIsEditing] = useState(false);
   const [draft, setDraft] = useState(todo.text);
@@ -16,10 +16,10 @@ function TodoItem({ todo }) {
     }
   }
 
-  const handleSave = () => {
-    todosContext.editTodo(todo.id, draft);
-    setIsEditing(false);
-  };
+  // const handleSave = () => {
+  //   todosContext.editTodo(todo.id, draft);
+  //   setIsEditing(false);
+  // };
 
   return (
     <li

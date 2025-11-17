@@ -5,8 +5,8 @@ import TodoItem from "./TodosItem";
 
 
 function TodosList() {
-    const {todosContext} = useContext(TodosContext);
-    const {filterContext} = useContext(FilterContext);
+    const todosContext = useContext(TodosContext);
+    const filterContext = useContext(FilterContext);
 
 
 if (!todosContext || !filterContext) {

@@ -8,14 +8,14 @@ export interface Todo {
 }
 
 
-// interface TodosContextType {
-//   todos: Todo[];
-//   addTodo: (text: string) => void;
-//   deleteTodo: (id: string) => void;
-//   toggleTodo: (id: string) => void;
-//   editTodo: (id: string, newText: string) => void;
-//   clearCompleted: () => void;
-// }
+interface TodosContextType {
+  todos: Todo[];
+  addTodo: (text: string) => void;
+  deleteTodo: (id: string) => void;
+  toggleTodo: (id: string) => void;
+  editTodo: (id: string, newText: string) => void;
+  clearCompleted: () => void;
+}
 
 const defaultTodos = [
   {
@@ -45,7 +45,7 @@ const defaultTodos = [
   },
 ];
 
-export const TodosContext = createContext(null);
+export const TodosContext = createContext<TodosContextType | null>(null);
 
 // interface TodosContextType {
 //   todos: Todo[];

@@ -7,12 +7,11 @@ function TodoInput() {
 
   if (!todosContext) return null;
 
-  function handleSubmit(e) {
-    e.preventDefault();
-    if (text.trim()) {
-      todosContext.addTodo(text.trim());
+  function handleSubmit() {
+    // e.preventDefault();
+    if (text.trim() === "") return; 
+      todosContext.addTodo(text);
       setText("");
-    }
   }
 
   return (
